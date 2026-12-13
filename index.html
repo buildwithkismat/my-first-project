@@ -2,10 +2,98 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Kismat's First Project</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kismat's 2027 Vision Board | buildwithkismat</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, sans-serif; }
+    body {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f8fafc;
+      min-height: 100vh;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header { text-align: center; margin-bottom: 40px; }
+    header h1 {
+      font-size: 2.5rem;
+      background: linear-gradient(90deg, #38bdf8, #818cf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+    header p { color: #94a3b8; font-size: 1.1rem; }
+    .board {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      width: 100%;
+    }
+    .card {
+      background: rgba(30, 41, 59, 0.8);
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 25px;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+    .card:hover { transform: translateY(-6px); border-color: #38bdf8; }
+    .card h2 { font-size: 1.3rem; color: #38bdf8; margin-bottom: 12px; }
+    .card ul { list-style: none; color: #cbd5e1; line-height: 1.8; }
+    .card ul li::before { content: "✦ "; color: #818cf8; }
+    footer { margin-top: 50px; color: #64748b; font-size: 0.9rem; }
+  </style>
 </head>
 <body>
-  <h1>Hello GitHub! I am Kismat (buildwithkismat)</h1>
-  <p>This is my first live project using Git & GitHub Desktop.</p>
+
+  <header>
+    <h1>🚀 Vision Board 2027</h1>
+    <p>Building the future, one commit at a time — <strong>@buildwithkismat</strong></p>
+  </header>
+
+  <main class="board">
+    <div class="card">
+      <h2>💻 Tech & Development</h2>
+      <ul>
+        <li>Full-Stack & AI Developer</li>
+        <li>Consistent GitHub Streak</li>
+        <li>Build Real-World AI Projects</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>💪 Fitness & Discipline</h2>
+      <ul>
+        <li>Master Calisthenics & Strength</li>
+        <li>Daily Morning Routine</li>
+        <li>High Energy & Focus</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>🧠 Mindset & Growth</h2>
+      <ul>
+        <li>Deep Work & Continuous Learning</li>
+        <li>Document Every Milestone</li>
+        <li>Stay Calm & Consistent</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>🎯 Major 2027 Milestones</h2>
+      <ul>
+        <li>Launch Personal Tech Brand</li>
+        <li>Financial Independence</li>
+        <li>Inspire & Help Builders</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    Started on December 13, 2026 • Deployed with Git & GitHub
+  </footer>
+
 </body>
 </html>
+
